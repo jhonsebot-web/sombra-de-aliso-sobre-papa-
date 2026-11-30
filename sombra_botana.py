@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 
 # 1. Datos del problema (Alnus acuminata en Granja Botana)
 altura_m = 10.5      # Altura total del aliso (m)
-radio_copa_m = 3.2   # Primera versión: Sin poda (3.2 m) -> Segunda versión: Con poda (2.1 m)
+radio_copa_m = 2.1.   # Primera versión: Sin poda (3.2 m) -> Segunda versión: Con poda (2.1 m)
 elevaciones = [20, 40, 60]
 
 print(f"Aliso (H = {altura_m} m | Radio copa = {radio_copa_m} m)")
